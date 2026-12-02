@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "author": "Benjamín Farías",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": 75.66,
+      "left": 371.3,
+      "rotate": 270,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht1",
+      "top": -43.2,
+      "left": 78.3,
+      "rotate": 270,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot1",
+      "top": 250.6,
+      "left": 17.9,
+      "rotate": 270,
+      "attrs": {}
+    },
+    { "type": "wokwi-relay-module", "id": "relay1", "top": -9.4, "left": 624, "attrs": {} },
+    { "type": "wokwi-relay-module", "id": "relay2", "top": 317, "left": 604.8, "attrs": {} },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": 379.5,
+      "left": 294.9,
+      "rotate": 180,
+      "attrs": { "volume": "0.1" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "esp:3V3", "dht1:VCC", "purple", [ "h-38.4", "v-76.95", "h-124.8" ] ],
+    [ "dht1:SDA", "esp:4", "green", [ "v-0.1", "h297.6", "v115.2" ] ],
+    [ "dht1:GND", "esp:GND.2", "black", [ "h0" ] ],
+    [ "pot1:GND", "esp:GND.1", "black", [ "v19.2", "h48" ] ],
+    [ "pot1:SIG", "esp:34", "orange", [ "v0.4", "h288" ] ],
+    [ "pot1:VCC", "esp:3V3", "red", [ "v-9.6", "h-56.8" ] ],
+    [ "relay1:VCC", "esp:5V", "white", [ "h-48", "v67.35" ] ],
+    [ "relay1:GND", "esp:GND.3", "black", [ "v-48.4", "h-182.4" ] ],
+    [ "esp:26", "relay1:IN", "green", [ "v28.65", "h153.6" ] ],
+    [ "relay2:VCC", "esp:5V", "red", [ "h0" ] ],
+    [ "relay2:GND", "esp:GND.1", "violet", [ "v-0.4", "h-124.8", "v-115.05" ] ],
+    [ "relay2:IN", "esp:27", "green", [ "v19", "h-192" ] ],
+    [ "bz1:2", "esp:25", "gold", [ "v-14.7", "h89.5", "v-134.25" ] ],
+    [ "bz1:1", "esp:GND.1", "gray", [ "h117.9", "v-148.95" ] ]
+  ],
+  "dependencies": {}
+}

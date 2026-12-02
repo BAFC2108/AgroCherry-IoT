@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- AgroCherry Palette -->
+    <color name="cherry_red">#D32F2F</color>
+    <color name="cherry_primary">#E53935</color>
+    <color name="leaf_green">#43A047</color>
+    <color name="water_blue">#1E88E5</color>
+    <color name="wind_teal">#00ACC1</color>
+    <color name="off_gray">#78909C</color>
+    <color name="card_bg">#F1F8E9</color>
+    <color name="card_stroke">#C5E1A5</color>
+    <color name="text_primary">#263238</color>
+</resources>
